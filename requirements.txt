@@ -1,0 +1,6 @@
+pandas>=2.2,<4
+seaborn>=0.13,<0.14
+matplotlib>=3.9,<4
+notebook>=7,<8
+nbconvert>=7,<8
+ipykernel>=6

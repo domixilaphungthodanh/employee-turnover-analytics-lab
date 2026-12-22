@@ -1,0 +1,10 @@
+.venv/
+*.zip
+data/
+database/
+outputs/
+__pycache__/
+.ipynb_checkpoints/
+*.db
+.env
+kaggle.json

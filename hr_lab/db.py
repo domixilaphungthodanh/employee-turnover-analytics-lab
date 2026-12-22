@@ -17,7 +17,7 @@ def check(db):
         FROM employees""").fetchone()
     if result[:2] != (1470, 1470) or db.execute("PRAGMA integrity_check").fetchone()[0] != 'ok':
         raise ValueError("Kiểm tra lại số hồ sơ và khóa nhân viên")
-    print("Hồ sơ, mã riêng, trạng thái hợp lệ:", result)
+    print("Rows, unique IDs, valid statuses:", result)
 
 
 def prepare(path=DB, raw=None):
@@ -47,3 +47,4 @@ def prepare(path=DB, raw=None):
             db.close()
         import os
         os.link(tmp, path)
+
